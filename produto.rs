@@ -1,16 +1,16 @@
 use std::io;
 
-fn main()
-{
+fn main() {
+   
     let mut valor = String::new();
     let ler = io::stdin();
-    let mut n:f64;
-    ler.read_line(&mut valor).expect("erro: valor não pode ser lido");
-    n = valor.trim().parse().expect("erro: valor não é int");
+    let mut n:i32;
+    ler.read_line(&mut valor).expect("");
+    n = valor.trim().parse().expect("");
     valor.clear();
-    ler.read_line(&mut valor).expect("erro: valor não pode ser lido");
-    n  = n * valor.trim().parse::<f64>().expect("erro: valor não é int");
+    ler.read_line(&mut valor).expect("");
+    n = n * valor.trim().parse::<i32>().expect("");
     
-
-    println!("media = {}",n);
+    println!("PROD = {}",n);
+    
 }
